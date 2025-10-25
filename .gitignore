@@ -1,11 +1,15 @@
+# Python
 __pycache__/
 *.pyc
-*.sqlite3
-env/
+
+# Environment
 venv/
-*.log
+.env
+
+# Django static & media
 staticfiles/
 media/
-.env
-.env
-.env
+
+# IDE files
+.vscode/
+.idea/
